@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+tmp-video-frames
+training-video-system
+docs/superpowers
+*.md
+!DEVELOPER-SETUP.md
+.env*
+!.env.example
+!.env.local.example
